@@ -1,0 +1,47 @@
+body{
+  background-image: url(image.jpg) , url(images.jpg);
+
+  background-size: contain , cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  justify-content: center;
+  display: flex;
+
+}
+.top ul{
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  background-color: rgba(3, 55, 226, 0.411);
+  padding: 30px;
+  justify-content: flex-end;
+}
+.bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 100px;
+}
+.left{
+color: rgb(168, 166, 166);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.left h1{
+  color: white;
+  font-size: 60px;
+} 
+.right h3{
+background-color: white;
+color: black;
+width: 200px;
+height: 200px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 25px;
+}
